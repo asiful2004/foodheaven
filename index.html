@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Heaven Hotel & Restaurant</title>
+  <meta name="description"
+    content="Food Heaven Hotel & Restaurant - Redefining Bangladeshi heritage through a modern gourmet lens.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="shortcut icon" href="https://arodx.com/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Minimalist Header -->
+  <header id="main-header">
+    <a href="#" class="nav-logo">Food Heaven.</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservation">Booking</a></li>
+        <li><a href="#location">Find us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Magazine Hero -->
+  <section id="home" class="hero">
+    <div class="hero-layout reveal">
+      <div class="hero-text">
+        <div id="status-container"></div>
+        <h1>Where Taste Meets Luxury</h1>
+        <p>Authentic Bangladeshi cuisine crafted with passion and elegance.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn-solid">View the Menu</a>
+          <a href="#reservation" class="btn-outline">Reservations</a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="assets/hero.png" alt="Signature Entryway">
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu - Asymmetric Layout -->
+  <section id="menu" class="menu-section">
+    <div class="reveal" style="margin-bottom: 80px; text-align: center;">
+      <h2 style="font-size: 4rem;">The Selection</h2>
+      <p style="text-transform: uppercase; letter-spacing: 5px; color: #777;">Quality over Quantity</p>
+    </div>
+
+    <!-- Item 1 -->
+    <div class="menu-item reveal">
+      <div class="menu-img">
+        <img src="assets/bamboo-chicken.png" alt="Bamboo Chicken">
+      </div>
+      <div class="menu-info">
+        <h2>Bamboo <br>Chicken.</h2>
+        <p>A masterpiece of tribal culinary art. Slow-cooked inside fire-charred bamboo, infused with wild forest spices
+          and a deep smoky essence.</p>
+        <div class="menu-price">৳ 1550</div>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="menu-item reveal">
+      <div class="menu-img">
+        <img src="assets/dish-1.png" alt="Seafood Salad">
+      </div>
+      <div class="menu-info">
+        <h2>Seafood <br>Salad.</h2>
+        <p>Fresh calamari and wild-caught prawns paired with citrus-spritzed greens. A refreshing awakening for the
+          modern palate.</p>
+        <div class="menu-price">৳ 1150</div>
+      </div>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="menu-item reveal">
+      <div class="menu-img">
+        <img src="assets/momo.png" alt="Steamed Momo">
+      </div>
+      <div class="menu-info">
+        <h2>Steamed <br>Momo.</h2>
+        <p>Finely minced chicken heart and savory herbs encased in translucent dough. Served with a curated house chili
+          oil.</p>
+        <div class="menu-price">৳ 850</div>
+      </div>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="menu-item reveal">
+      <div class="menu-img">
+        <img src="assets/shanni-pitha.png" alt="Shanni Pitha">
+      </div>
+      <div class="menu-info">
+        <h2>Shanni <br>Pitha.</h2>
+        <p>The crown of Bengali winter desserts. Steamed rice cake filled with caramel-like date molasses and shredded
+          coconut shards.</p>
+        <div class="menu-price">৳ 450</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section id="reservation" class="reservation">
+    <div class="reveal">
+      <h2 style="font-size: 3.5rem;">Join the Table.</h2>
+      <p style="color: #666; margin-top: 10px;">We recommend booking 48 hours in advance for the best experience.</p>
+    </div>
+
+    <form class="res-form reveal" id="reservation-form">
+      <input type="text" placeholder="GUEST NAME" required>
+      <input type="tel" placeholder="CONTACT NO." required>
+      <select required>
+        <option value="" disabled selected>PARTY SIZE</option>
+        <option>2 PEOPLE</option>
+        <option>4 PEOPLE</option>
+        <option>6+ PEOPLE</option>
+      </select>
+      <input type="date" required>
+      <input type="time" required>
+      <select>
+        <option value="main">MAIN HALL</option>
+        <option value="terrace">GARDEN TERRACE</option>
+      </select>
+      <textarea placeholder="ANY SPECIAL CONSIDERATIONS? ALLERGIES, CELEBRATIONS..."></textarea>
+      <button type="submit" class="res-btn">Secure Your Table</button>
+    </form>
+  </section>
+
+  <!-- Location Map -->
+  <section id="location" style="padding: 100px 8%;">
+    <div class="reveal" style="text-align: center; margin-bottom: 50px;">
+      <h2 style="font-size: 3rem;">Find Us.</h2>
+      <p style="margin-top: 10px; color: #888;">1308, Begum Rokeya Sharani, Dhaka 1216</p>
+    </div>
+
+    <div class="reveal" style="height: 500px; border: 1px solid var(--line-color);">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.627734268615!2d90.370535!3d23.7972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0cd243de529%3A0xe549557b7781b0!2sBegum%20Rokeya%20Sarani%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1710526000000!5m2!1sen!2sbd"
+        width="100%" height="100%" style="border:0; filter: grayscale(1);" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid reveal">
+      <div class="footer-col">
+        <h3 class="footer-logo">Food Heaven.</h3>
+        <p>Committed to the preservation of heritage and the pursuit of culinary perfection.</p>
+        <div style="margin-top: 2rem; display: flex; gap: 2rem; font-size: 1.2rem;">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#home">Home</a>
+        <a href="#menu">Our Selection</a>
+        <a href="#reservation">Bookings</a>
+        <a href="#location">Find us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p>12:00 PM - 10:00 PM</p>
+        <p>hello@foodheaven.com</p>
+        <p>+880 1800-667788</p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>&copy; 2026 Food Heaven Hotel & Restaurant. All Rights Reserved.</p>
+      <p style="margin-top: 10px;">Curation & Design: <a href="https://arodx.com" target="_blank">arodx.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Fixed Utilities -->
+  <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+  <a href="https://wa.me/8801800667788" class="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
